@@ -3,7 +3,7 @@
 Can weather and fuel-moisture readings tell a fire crew how big a fire will get?
 This project uses the **UCI Forest Fires** dataset (517 fires in Montesinho Natural Park, Portugal, 2000–2003) to answer that with linear regression, regularized regression (Ridge and Lasso) and logistic regression, following the **CRISP-DM** process.
 
-📓 **[Notebook](forest_fires_regression_lab.ipynb)** · 🌐 **[HTML report](forest_fires_regression_lab.html)** (download and open in a browser to see every chart)
+📓 **[Notebook](forest_fires_regression_lab.ipynb)** · 🌐 **[HTML report](forest_fires_regression_lab.html)**
 
 ## Highlights
 
